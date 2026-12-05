@@ -19,6 +19,9 @@ h2 { font-size: 18px; margin: 32px 0 8px; }
 p, li { color: var(--text); }
 ul { padding-left: 20px; }
 .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 20px; padding: 24px; }
+.notice { margin-bottom: 16px; }
+.notice h2 { margin-top: 0; }
+nav.links + .panel { margin-top: 24px; }
 .muted { color: var(--muted); font-size: 14px; }
 a { color: var(--accent); }
 nav.links { display: flex; flex-direction: column; gap: 12px; margin-top: 16px; }
@@ -29,7 +32,6 @@ footer { margin-top: 40px; }
 <body>
 <main>
 <header><a href="../">← 머플</a></header>
-
 <h1>머플</h1>
 <p class="muted">가족이 함께 쓰는 자산·현금흐름 대시보드</p>
 <div class="panel">
