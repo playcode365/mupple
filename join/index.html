@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>머플 초대</title>
+<meta name="description" content="가족이 머플로 초대했어요. 링크를 누르면 앱에서 바로 참여할 수 있어요.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0a0d18">
+<link rel="canonical" href="https://playcode365.com/mupple/join/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PlayCode365">
+<meta property="og:title" content="머플 초대">
+<meta property="og:description" content="가족이 머플로 초대했어요. 링크를 누르면 앱에서 바로 참여할 수 있어요.">
+<meta property="og:url" content="https://playcode365.com/mupple/join/">
+<meta property="og:image" content="https://playcode365.com/mupple/assets/og.png">
+<meta property="og:image:alt" content="머플 앱 화면: 우리 집 총 자산과 순자산 추이">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="머플 초대">
+<meta name="twitter:description" content="가족이 머플로 초대했어요. 링크를 누르면 앱에서 바로 참여할 수 있어요.">
+<meta name="twitter:image" content="https://playcode365.com/mupple/assets/og.png">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #07090f;
+  --sky: #0d1226;
+  --panel: rgba(255,255,255,.055);
+  --panel-strong: rgba(255,255,255,.085);
+  --line: rgba(255,255,255,.10);
+  --text: #f5f5f7;
+  --muted: rgba(245,245,247,.70);
+  --faint: rgba(245,245,247,.48);
+  --accent: #ff8a2b;
+  --moon: #ffd9a8;
+  --radius: 28px;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; min-height: 100vh; min-height: 100dvh; background: var(--bg); color: var(--text);
+  font: 17px/1.65 "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Hiragino Sans", system-ui, sans-serif;
+  letter-spacing: -0.01em; word-break: keep-all; overflow-wrap: anywhere; -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+:lang(ja) body { word-break: normal; overflow-wrap: normal; line-break: strict; }
+[hidden] { display: none !important; }
+
+/* Night sky (same as the home page) */
+.sky { position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(60vmax 50vmax at 85% -10%, rgba(255,190,120,.16), transparent 60%),
+    radial-gradient(50vmax 40vmax at 0% 30%, rgba(70,90,190,.20), transparent 60%),
+    linear-gradient(180deg, var(--sky) 0%, var(--bg) 70%); }
+.sky::before { content: ""; position: absolute; inset: 0; opacity: .55;
+  background-image:
+    radial-gradient(1px 1px at 12% 18%, #fff, transparent),
+    radial-gradient(1px 1px at 28% 62%, #fff, transparent),
+    radial-gradient(1.4px 1.4px at 46% 12%, #fff, transparent),
+    radial-gradient(1px 1px at 64% 38%, #fff, transparent),
+    radial-gradient(1px 1px at 78% 72%, #fff, transparent),
+    radial-gradient(1.2px 1.2px at 90% 22%, #fff, transparent),
+    radial-gradient(1px 1px at 8% 84%, #fff, transparent),
+    radial-gradient(1px 1px at 54% 88%, #fff, transparent),
+    radial-gradient(1px 1px at 36% 32%, rgba(255,255,255,.7), transparent),
+    radial-gradient(1px 1px at 70% 8%, rgba(255,255,255,.7), transparent); }
+
+main { max-width: 600px; margin: 0 auto; padding: max(28px, env(safe-area-inset-top)) 20px max(40px, env(safe-area-inset-bottom)); }
+.brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 700; font-size: 18px; }
+.brand img { width: 32px; height: 32px; border-radius: 8px; }
+
+.hero { margin: 44px 0 28px; }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; color: var(--moon);
+  padding: 6px 14px; border-radius: 999px; background: rgba(255,200,140,.08); border: 1px solid rgba(255,200,140,.18); }
+.eyebrow i { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px var(--accent); }
+h1 { font-size: clamp(34px, 8.4vw, 54px); line-height: 1.12; letter-spacing: -0.035em; margin: 20px 0 14px; font-weight: 750; }
+.lede { font-size: clamp(16px, 2.4vw, 19px); color: var(--muted); margin: 0; }
+
+.glass { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+.card { padding: 26px 24px 24px; }
+.label { margin: 0; font-size: 14px; font-weight: 600; color: var(--faint); }
+.code-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 6px; }
+.code { font-size: clamp(30px, 8.6vw, 46px); font-weight: 720; letter-spacing: .04em; font-variant-numeric: tabular-nums;
+  line-height: 1.2; color: var(--moon); white-space: nowrap; user-select: all; -webkit-user-select: all; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 22px; border-radius: 999px;
+  font: inherit; font-weight: 650; font-size: 16px; text-decoration: none; cursor: pointer; border: 0;
+  transition: transform .15s ease, background .2s ease; }
+.btn:active { transform: scale(.97); }
+.btn-primary { background: #f5f5f7; color: #0a0b10; }
+.btn-primary:hover { background: #fff; }
+.btn-glass { background: var(--panel-strong); border: 1px solid var(--line); color: var(--text); }
+.btn-glass:hover { background: rgba(255,255,255,.12); }
+.btn-small { min-height: 44px; padding: 0 16px; font-size: 15px; }
+.btn svg { width: 18px; height: 18px; flex: none; }
+.btn:focus-visible, a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .btn { transition: none; } .btn:active { transform: none; } }
+
+.actions { display: grid; gap: 12px; margin-top: 22px; }
+.actions .btn { width: 100%; }
+.hint { margin: 16px 0 0; color: var(--muted); font-size: 15px; }
+
+.desk { display: grid; grid-template-columns: auto 1fr; gap: 24px; align-items: center; margin-top: 22px; }
+.qr { width: 168px; height: 168px; padding: 10px; background: #fff; border-radius: 18px; }
+.qr svg { display: block; width: 100%; height: 100%; }
+.desk p { margin: 0 0 14px; color: var(--muted); font-size: 15px; }
+.desk .stores { display: grid; gap: 10px; }
+@media (max-width: 520px) { .desk { grid-template-columns: 1fr; justify-items: center; text-align: center; } .desk .stores { width: 100%; } }
+
+.bad { padding: 26px 24px; }
+.bad p { margin: 0 0 18px; color: var(--muted); }
+.bad .stores { display: grid; gap: 10px; }
+
+.toast { position: fixed; left: 50%; bottom: max(28px, env(safe-area-inset-bottom)); transform: translate(-50%, 20px); opacity: 0;
+  padding: 10px 18px; border-radius: 999px; background: rgba(30,32,42,.92); border: 1px solid var(--line); color: var(--text);
+  font-size: 15px; font-weight: 600; pointer-events: none; transition: opacity .2s ease, transform .2s ease; }
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+footer { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 8px 18px; color: var(--faint); font-size: 14px; }
+footer a { color: var(--faint); text-decoration: none; }
+footer a:hover { color: var(--text); }
+</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true"></div>
+<main>
+  <a class="brand" href="../"><img src="../assets/icon-512.png" alt="" width="32" height="32"><span data-t="app">머플</span></a>
+
+  <!-- A valid invite -->
+  <div id="ok" hidden>
+    <div class="hero">
+      <span class="eyebrow"><i></i><span data-t="eyebrow">머플 초대</span></span>
+      <h1 data-t="title">가족이 머플로 초대했어요</h1>
+      <p class="lede" data-t="lede">같은 프로젝트에서 자산과 현금흐름을 함께 기록해요.</p>
+    </div>
+
+    <section class="glass card" aria-labelledby="code-label">
+      <p class="label" id="code-label" data-t="codeLabel">초대 코드</p>
+      <div class="code-row">
+        <span class="code" id="code"></span>
+        <button class="btn btn-glass btn-small" type="button" id="copy">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5"/></svg>
+          <span data-t="copy">코드 복사</span>
+        </button>
+      </div>
+
+      <!-- iPhone, iPad, Mac -->
+      <div id="apple" hidden>
+        <div class="actions">
+          <a class="btn btn-primary" id="apple-open" data-t="openApp">앱에서 열기</a>
+          <a class="btn btn-glass" id="apple-store" href="https://apps.apple.com/app/id6833055435" data-t="copyAndAppStore">코드 복사하고 App Store 열기</a>
+        </div>
+        <p class="hint" data-t="appleHint">설치한 뒤 이 링크를 다시 눌러도 돼요.</p>
+      </div>
+
+      <!-- Android -->
+      <div id="android" hidden>
+        <div class="actions">
+          <a class="btn btn-primary" id="android-open" data-t="openApp">앱에서 열기</a>
+          <a class="btn btn-glass" id="android-store" data-t="googlePlay">Google Play에서 받기</a>
+        </div>
+        <p class="hint" data-t="androidHint">설치하고 처음 열면 초대 코드가 채워져 있어요.</p>
+      </div>
+
+      <!-- A computer -->
+      <div id="other" hidden>
+        <div class="desk">
+          <div class="qr" id="qr" role="img" aria-label=""></div>
+          <div>
+            <p data-t="deskHint">휴대폰 카메라로 QR 코드를 찍으면 이 초대가 열려요.</p>
+            <div class="stores">
+              <a class="btn btn-glass btn-small" href="https://apps.apple.com/app/id6833055435" data-t="appStore">App Store에서 받기</a>
+              <a class="btn btn-glass btn-small" id="other-play" data-t="googlePlay">Google Play에서 받기</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- A link without a valid code -->
+  <div id="bad" hidden>
+    <div class="hero">
+      <span class="eyebrow"><i></i><span data-t="eyebrow">머플 초대</span></span>
+      <h1 data-t="badTitle">초대 링크가 올바르지 않아요</h1>
+    </div>
+    <section class="glass bad">
+      <p data-t="badBody">초대한 가족에게 링크를 다시 받아 주세요. 초대 코드를 받았다면 앱의 "초대 코드로 참여"에 넣어도 돼요.</p>
+      <div class="stores">
+        <a class="btn btn-glass btn-small" href="https://apps.apple.com/app/id6833055435" data-t="appStore">App Store에서 받기</a>
+        <a class="btn btn-glass btn-small" href="https://play.google.com/store/apps/details?id=com.playcode365.moaon" data-t="googlePlay">Google Play에서 받기</a>
+      </div>
+    </section>
+  </div>
+
+  <noscript>
+    <div class="hero"><h1>머플 초대</h1><p class="lede">이 페이지를 보려면 JavaScript를 켜 주세요.</p></div>
+    <section class="glass bad"><div class="stores">
+      <a class="btn btn-glass btn-small" href="https://apps.apple.com/app/id6833055435">App Store</a>
+      <a class="btn btn-glass btn-small" href="https://play.google.com/store/apps/details?id=com.playcode365.moaon">Google Play</a>
+    </div></section>
+  </noscript>
+
+  <footer>
+    <a href="../" data-t="home">머플 홈</a>
+    <a href="../support/" data-t="support">지원</a>
+    <span>© PlayCode365</span>
+  </footer>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  var APP_STORE = "https://apps.apple.com/app/id6833055435";
+  var PACKAGE = "com.playcode365.moaon";
+
+  var TEXT = {
+    ko: {
+      app: "머플", eyebrow: "머플 초대", title: "가족이 머플로 초대했어요",
+      lede: "같은 프로젝트에서 자산과 현금흐름을 함께 기록해요.",
+      codeLabel: "초대 코드", copy: "코드 복사", copied: "초대 코드를 복사했어요",
+      openApp: "앱에서 열기", copyAndAppStore: "코드 복사하고 App Store 열기",
+      appleHint: "설치한 뒤 이 링크를 다시 눌러도 돼요.",
+      googlePlay: "Google Play에서 받기", appStore: "App Store에서 받기",
+      androidHint: "설치하고 처음 열면 초대 코드가 채워져 있어요.",
+      deskHint: "휴대폰 카메라로 QR 코드를 찍으면 이 초대가 열려요.",
+      qrLabel: "이 초대 링크의 QR 코드",
+      badTitle: "초대 링크가 올바르지 않아요",
+      badBody: "초대한 가족에게 링크를 다시 받아 주세요. 초대 코드를 받았다면 앱의 “초대 코드로 참여”에 넣어도 돼요.",
+      home: "머플 홈", support: "지원", pageTitle: "머플 초대"
+    },
+    en: {
+      app: "Mupple", eyebrow: "Mupple invite", title: "You’re invited to Mupple",
+      lede: "Keep track of your assets and cash flow together, in one household.",
+      codeLabel: "Invite code", copy: "Copy code", copied: "Invite code copied",
+      openApp: "Open in the app", copyAndAppStore: "Copy code and open the App Store",
+      appleHint: "Once it’s installed, you can tap this link again.",
+      googlePlay: "Get it on Google Play", appStore: "Download on the App Store",
+      androidHint: "When you first open the app, the invite code is already filled in.",
+      deskHint: "Scan the QR code with your phone’s camera to open this invite.",
+      qrLabel: "QR code for this invite link",
+      badTitle: "This invite link isn’t valid",
+      badBody: "Ask the person who invited you to send the link again. If you have the invite code, you can enter it in the app under “Join with invite code”.",
+      home: "Mupple home", support: "Support", pageTitle: "Mupple invite"
+    },
+    ja: {
+      app: "モプル", eyebrow: "モプルへの招待", title: "モプルに招待されました",
+      lede: "同じグループで、資産とキャッシュフローを一緒に記録しましょう。",
+      codeLabel: "招待コード", copy: "コードをコピー", copied: "招待コードをコピーしました",
+      openApp: "アプリで開く", copyAndAppStore: "コードをコピーしてApp Storeを開く",
+      appleHint: "インストールしたあと、もう一度このリンクを開いても大丈夫です。",
+      googlePlay: "Google Playで入手", appStore: "App Storeで入手",
+      androidHint: "インストールして初めて開くと、招待コードが入力されています。",
+      deskHint: "スマートフォンのカメラでQRコードを読み取ると、この招待が開きます。",
+      qrLabel: "この招待リンクのQRコード",
+      badTitle: "招待リンクが正しくありません",
+      badBody: "招待した家族にリンクをもう一度送ってもらってください。招待コードがあれば、アプリの「招待コードで参加」に入力することもできます。",
+      home: "モプル ホーム", support: "サポート", pageTitle: "モプルへの招待"
+    }
+  };
+
+  var params = new URLSearchParams(location.search);
+
+  function pickLanguage() {
+    var forced = params.get("lang");
+    if (forced && TEXT[forced]) return forced;
+    var list = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
+    for (var i = 0; i < list.length; i++) {
+      var l = String(list[i]).toLowerCase().slice(0, 2);
+      if (TEXT[l]) return l;
+    }
+    return "en";
+  }
+
+  // "apple" (iPhone, iPad, Mac), "android", or "other" (a computer).
+  function pickDevice() {
+    var forced = params.get("device");
+    if (forced === "apple" || forced === "android" || forced === "other") return forced;
+    var ua = navigator.userAgent || "";
+    if (/android/i.test(ua)) return "android";
+    if (/iphone|ipad|ipod/i.test(ua)) return "apple";
+    if (/macintosh/i.test(ua)) return "apple"; // Mac, and iPad asking for the desktop site
+    return "other";
+  }
+
+  // Same rule as the app: "MM", then 4 and 4 from the invite code alphabet,
+  // with or without a separator. Letters I and O and digits 0 and 1 never appear.
+  function normalizeCode(raw) {
+    if (!raw) return null;
+    var m = String(raw).trim().toUpperCase().match(/^MM[\s-]?([A-HJ-NP-Z2-9]{4})[\s-]?([A-HJ-NP-Z2-9]{4})$/);
+    return m ? "MM-" + m[1] + "-" + m[2] : null;
+  }
+
+  var lang = pickLanguage();
+  var t = TEXT[lang];
+  document.documentElement.lang = lang;
+  document.title = t.pageTitle;
+  var nodes = document.querySelectorAll("[data-t]");
+  for (var i = 0; i < nodes.length; i++) {
+    var key = nodes[i].getAttribute("data-t");
+    if (t[key] != null) nodes[i].textContent = t[key];
+  }
+
+  var code = normalizeCode(params.get("code"));
+  if (!code) {
+    document.getElementById("bad").hidden = false;
+    return;
+  }
+
+  var device = pickDevice();
+  var page = "https://playcode365.com/mupple/join/?code=" + code;
+  var play = "https://play.google.com/store/apps/details?id=" + PACKAGE + "&referrer=" + encodeURIComponent("invite_code=" + code);
+
+  document.getElementById("ok").hidden = false;
+  document.getElementById("code").textContent = code;
+  document.getElementById(device).hidden = false;
+
+  var toastTimer;
+  function toast(message) {
+    var el = document.getElementById("toast");
+    el.textContent = message;
+    el.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { el.classList.remove("show"); }, 2200);
+  }
+
+  function copyFallback(text) {
+    var area = document.createElement("textarea");
+    area.value = text;
+    area.setAttribute("readonly", "");
+    area.style.position = "fixed";
+    area.style.opacity = "0";
+    document.body.appendChild(area);
+    area.select();
+    area.setSelectionRange(0, text.length);
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(area);
+    return ok;
+  }
+
+  // Resolves to whether the code reached the clipboard. Never waits more than a moment.
+  function copyCode() {
+    if (navigator.clipboard && window.isSecureContext) {
+      var write = navigator.clipboard.writeText(code).then(function () { return true; }, function () { return copyFallback(code); });
+      var timeout = new Promise(function (resolve) { setTimeout(function () { resolve(false); }, 800); });
+      return Promise.race([write, timeout]);
+    }
+    return Promise.resolve(copyFallback(code));
+  }
+
+  document.getElementById("copy").addEventListener("click", function () {
+    copyCode().then(function (ok) { if (ok) toast(t.copied); });
+  });
+
+  if (device === "apple") {
+    document.getElementById("apple-open").href = "mupple://join?code=" + code;
+    document.getElementById("apple-store").addEventListener("click", function (event) {
+      event.preventDefault();
+      var go = function () { location.href = APP_STORE; };
+      copyCode().then(function (ok) {
+        if (ok) { toast(t.copied); setTimeout(go, 500); } else { go(); }
+      });
+    });
+  } else if (device === "android") {
+    document.getElementById("android-open").href =
+      "intent://join?code=" + code + "#Intent;scheme=" + PACKAGE + ";package=" + PACKAGE +
+      ";S.browser_fallback_url=" + encodeURIComponent(play) + ";end";
+    document.getElementById("android-store").href = play;
+  } else {
+    document.getElementById("other-play").href = play;
+    var box = document.getElementById("qr");
+    box.setAttribute("aria-label", t.qrLabel);
+    box.innerHTML = qrSvg(page);
+  }
+
+  // ── QR code ───────────────────────────────────────────────────────────────
+  // A small QR encoder: byte mode, error correction level M, versions 1–10,
+  // with the lowest-penalty mask. Follows ISO/IEC 18004.
+  function qrSvg(text) {
+    var bytes = Array.prototype.slice.call(new TextEncoder().encode(text));
+    var ECC = [0, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26];  // per block, level M
+    var BLOCKS = [0, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5];
+    function rawModules(v) {
+      var r = (16 * v + 128) * v + 64;
+      if (v >= 2) { var n = Math.floor(v / 7) + 2; r -= (25 * n - 10) * n - 55; if (v >= 7) r -= 36; }
+      return r;
+    }
+    function dataCodewords(v) { return Math.floor(rawModules(v) / 8) - ECC[v] * BLOCKS[v]; }
+
+    var ver = 1;
+    for (; ver <= 10; ver++) {
+      if (4 + (ver < 10 ? 8 : 16) + bytes.length * 8 <= dataCodewords(ver) * 8) break;
+    }
+    if (ver > 10) return "";
+    var size = ver * 4 + 17;
+
+    // Data bits
+    var bits = [];
+    function put(val, len) { for (var i = len - 1; i >= 0; i--) bits.push((val >>> i) & 1); }
+    put(4, 4);
+    put(bytes.length, ver < 10 ? 8 : 16);
+    bytes.forEach(function (b) { put(b, 8); });
+    var cap = dataCodewords(ver) * 8;
+    put(0, Math.min(4, cap - bits.length));
+    put(0, (8 - bits.length % 8) % 8);
+    for (var pad = 0xEC; bits.length < cap; pad ^= 0xEC ^ 0x11) put(pad, 8);
+    var data = [];
+    for (var i = 0; i < bits.length; i += 8) {
+      var byte = 0;
+      for (var j = 0; j < 8; j++) byte = (byte << 1) | bits[i + j];
+      data.push(byte);
+    }
+
+    // Reed–Solomon
+    function mul(x, y) {
+      var z = 0;
+      for (var i = 7; i >= 0; i--) { z = (z << 1) ^ ((z >>> 7) * 0x11D); z ^= ((y >>> i) & 1) * x; }
+      return z & 0xFF;
+    }
+    function divisor(degree) {
+      var r = [];
+      for (var i = 0; i < degree - 1; i++) r.push(0);
+      r.push(1);
+      var root = 1;
+      for (var i = 0; i < degree; i++) {
+        for (var j = 0; j < r.length; j++) { r[j] = mul(r[j], root); if (j + 1 < r.length) r[j] ^= r[j + 1]; }
+        root = mul(root, 0x02);
+      }
+      return r;
+    }
+    function remainder(d, div) {
+      var r = div.map(function () { return 0; });
+      d.forEach(function (b) {
+        var f = b ^ r.shift();
+        r.push(0);
+        div.forEach(function (c, i) { r[i] ^= mul(c, f); });
+      });
+      return r;
+    }
+    var nBlocks = BLOCKS[ver], eccLen = ECC[ver], raw = Math.floor(rawModules(ver) / 8);
+    var nShort = nBlocks - raw % nBlocks, shortLen = Math.floor(raw / nBlocks);
+    var div = divisor(eccLen), blocks = [];
+    for (var b = 0, k = 0; b < nBlocks; b++) {
+      var len = shortLen - eccLen + (b < nShort ? 0 : 1);
+      var dat = data.slice(k, k + len);
+      k += len;
+      var ecc = remainder(dat, div);
+      if (b < nShort) dat.push(0);
+      blocks.push(dat.concat(ecc));
+    }
+    var codewords = [];
+    for (var i = 0; i < blocks[0].length; i++) {
+      for (var j = 0; j < blocks.length; j++) {
+        if (i !== shortLen - eccLen || j >= nShort) codewords.push(blocks[j][i]);
+      }
+    }
+
+    // Function patterns
+    var mod = [], fn = [];
+    for (var y = 0; y < size; y++) { mod.push(new Array(size).fill(false)); fn.push(new Array(size).fill(false)); }
+    function setFn(x, y, dark) { mod[y][x] = dark; fn[y][x] = true; }
+    for (var i = 0; i < size; i++) { setFn(6, i, i % 2 === 0); setFn(i, 6, i % 2 === 0); }
+    [[3, 3], [size - 4, 3], [3, size - 4]].forEach(function (c) {
+      for (var dy = -4; dy <= 4; dy++) for (var dx = -4; dx <= 4; dx++) {
+        var x = c[0] + dx, y = c[1] + dy;
+        if (x < 0 || y < 0 || x >= size || y >= size) continue;
+        var dist = Math.max(Math.abs(dx), Math.abs(dy));
+        setFn(x, y, dist !== 2 && dist !== 4);
+      }
+    });
+    if (ver > 1) {
+      var na = Math.floor(ver / 7) + 2;
+      var step = Math.ceil((ver * 4 + 4) / (na * 2 - 2)) * 2;
+      var pos = [6];
+      for (var p = size - 7; pos.length < na; p -= step) pos.splice(1, 0, p);
+      for (var a = 0; a < na; a++) for (var c = 0; c < na; c++) {
+        if ((a === 0 && c === 0) || (a === 0 && c === na - 1) || (a === na - 1 && c === 0)) continue;
+        for (var dy = -2; dy <= 2; dy++) for (var dx = -2; dx <= 2; dx++)
+          setFn(pos[a] + dx, pos[c] + dy, Math.max(Math.abs(dx), Math.abs(dy)) !== 1);
+      }
+    }
+    function drawFormat(mask) {
+      var d = (0 << 3) | mask;  // level M is 00
+      var r = d;
+      for (var i = 0; i < 10; i++) r = (r << 1) ^ ((r >>> 9) * 0x537);
+      var f = ((d << 10) | r) ^ 0x5412;
+      function bit(i) { return ((f >>> i) & 1) !== 0; }
+      for (var i = 0; i <= 5; i++) setFn(8, i, bit(i));
+      setFn(8, 7, bit(6)); setFn(8, 8, bit(7)); setFn(7, 8, bit(8));
+      for (var i = 9; i < 15; i++) setFn(14 - i, 8, bit(i));
+      for (var i = 0; i < 8; i++) setFn(size - 1 - i, 8, bit(i));
+      for (var i = 8; i < 15; i++) setFn(8, size - 15 + i, bit(i));
+      setFn(8, size - 8, true);
+    }
+    drawFormat(0);
+    if (ver >= 7) {
+      var r = ver;
+      for (var i = 0; i < 12; i++) r = (r << 1) ^ ((r >>> 11) * 0x1F25);
+      var vb = (ver << 12) | r;
+      for (var i = 0; i < 18; i++) {
+        var dark = ((vb >>> i) & 1) !== 0, a = size - 11 + i % 3, c = Math.floor(i / 3);
+        setFn(a, c, dark); setFn(c, a, dark);
+      }
+    }
+
+    // Codewords in the zigzag
+    var n = 0;
+    for (var right = size - 1; right >= 1; right -= 2) {
+      if (right === 6) right = 5;
+      for (var v = 0; v < size; v++) for (var j = 0; j < 2; j++) {
+        var x = right - j, up = ((right + 1) & 2) === 0, y = up ? size - 1 - v : v;
+        if (!fn[y][x] && n < codewords.length * 8) {
+          mod[y][x] = ((codewords[n >>> 3] >>> (7 - (n & 7))) & 1) !== 0;
+          n++;
+        }
+      }
+    }
+
+    var MASKS = [
+      function (x, y) { return (x + y) % 2 === 0; },
+      function (x, y) { return y % 2 === 0; },
+      function (x, y) { return x % 3 === 0; },
+      function (x, y) { return (x + y) % 3 === 0; },
+      function (x, y) { return (Math.floor(x / 3) + Math.floor(y / 2)) % 2 === 0; },
+      function (x, y) { return x * y % 2 + x * y % 3 === 0; },
+      function (x, y) { return (x * y % 2 + x * y % 3) % 2 === 0; },
+      function (x, y) { return ((x + y) % 2 + x * y % 3) % 2 === 0; }
+    ];
+    function applyMask(m) {
+      for (var y = 0; y < size; y++) for (var x = 0; x < size; x++)
+        if (!fn[y][x] && MASKS[m](x, y)) mod[y][x] = !mod[y][x];
+    }
+    function penalty() {
+      var s = 0, dark = 0;
+      for (var y = 0; y < size; y++) {
+        for (var x = 0, runX = 1, runY = 1; x < size; x++) {
+          if (mod[y][x]) dark++;
+          if (x > 0) {
+            if (mod[y][x] === mod[y][x - 1]) { runX++; if (runX === 5) s += 3; else if (runX > 5) s++; } else runX = 1;
+            if (mod[x][y] === mod[x - 1][y]) { runY++; if (runY === 5) s += 3; else if (runY > 5) s++; } else runY = 1;
+          }
+          if (x > 0 && y > 0) {
+            var c = mod[y][x];
+            if (c === mod[y][x - 1] && c === mod[y - 1][x] && c === mod[y - 1][x - 1]) s += 3;
+          }
+          if (x + 6 < size) {
+            var rowPat = [mod[y][x], mod[y][x + 1], mod[y][x + 2], mod[y][x + 3], mod[y][x + 4], mod[y][x + 5], mod[y][x + 6]];
+            var colPat = [mod[x][y], mod[x + 1][y], mod[x + 2][y], mod[x + 3][y], mod[x + 4][y], mod[x + 5][y], mod[x + 6][y]];
+            [rowPat, colPat].forEach(function (q) {
+              if (q[0] && !q[1] && q[2] && q[3] && q[4] && !q[5] && q[6]) s += 40;
+            });
+          }
+        }
+      }
+      var total = size * size;
+      s += Math.floor(Math.abs(dark * 20 - total * 10) / total) * 10;
+      return s;
+    }
+    var best = 0, bestScore = Infinity;
+    for (var m = 0; m < 8; m++) {
+      applyMask(m); drawFormat(m);
+      var score = penalty();
+      if (score < bestScore) { bestScore = score; best = m; }
+      applyMask(m);
+    }
+    applyMask(best); drawFormat(best);
+
+    var quiet = 4, full = size + quiet * 2, path = "";
+    for (var y = 0; y < size; y++) for (var x = 0; x < size; x++)
+      if (mod[y][x]) path += "M" + (x + quiet) + " " + (y + quiet) + "h1v1h-1z";
+    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + full + " " + full + '" shape-rendering="crispEdges">' +
+      '<rect width="100%" height="100%" fill="#fff"/><path d="' + path + '" fill="#000"/></svg>';
+  }
+})();
+</script>
+</body>
+</html>
