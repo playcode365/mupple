@@ -306,6 +306,16 @@ h2 { font-size: clamp(30px, 4.2vw, 50px); line-height: 1.16; letter-spacing: -0.
 .tag { display: inline-block; font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); vertical-align: 3px; margin-left: 6px; }
 
 /* More grid */
+.themes { display: grid; grid-template-columns: repeat(7, 1fr); gap: 18px; margin-top: 48px; }
+.theme { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.phone.xs { width: 100%; max-width: 150px; border-radius: 26px; padding: 5px; }
+.phone.xs > img { border-radius: 22px; }
+.theme figcaption { display: flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; color: var(--muted); white-space: nowrap; }
+.theme figcaption i { width: 8px; height: 8px; border-radius: 50%; flex: none; }
+.theme .tag { margin-left: 0; vertical-align: 0; font-size: 11px; padding: 2px 7px; }
+@media (max-width: 960px) { .themes { grid-template-columns: repeat(4, 1fr); } }
+@media (max-width: 560px) { .themes { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; margin: 40px -16px 0; padding: 0 16px 8px; }
+  .theme { flex: 0 0 38%; scroll-snap-align: center; } }
 .more { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 44px; }
 .more .glass { padding: 24px; }
 .more h4 { margin: 0 0 6px; font-size: 17px; }
@@ -465,7 +475,7 @@ footer a:hover { color: var(--text); }
     <div class="wrap film">
       <div class="reveal">
         <div class="phone" style="margin:0 auto">
-          <video id="tour" src="assets/mupple-tour.mp4" poster="assets/poster.webp" muted loop playsinline preload="metadata" aria-label="머플 앱 화면 둘러보기 영상: 시작 화면, 홈, 현금흐름, 인사이트, 자산, 캘린더, 변경 기록"></video>
+          <video id="tour" src="assets/mupple-tour.mp4" poster="assets/poster.webp" muted loop playsinline preload="metadata" aria-label="머플 앱 화면 둘러보기 영상: 홈, 현금흐름, 인사이트, 자산(부동산·주식), 캘린더, 변경 기록, 색상 테마 7가지"></video>
           <button class="video-toggle" id="tour-toggle" type="button" aria-label="영상 재생">
             <svg id="ico-play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11l9.5-5.5z"/></svg>
             <svg id="ico-pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" hidden><path d="M3.5 2h3v12h-3zM9.5 2h3v12h-3z"/></svg>
@@ -482,6 +492,7 @@ footer a:hover { color: var(--text); }
           <li><b>인사이트</b>항목과 기간을 골라 보는 합계와 추이</li>
           <li><b>자산</b>주식·부동산·현금·대출을 계좌별로</li>
           <li><b>캘린더</b>가족 공유 일정 <span class="tag">Pro</span></li>
+          <li><b>색상 테마</b>밤하늘부터 오션까지 7가지</li>
         </ul>
       </div>
     </div>
@@ -565,6 +576,46 @@ footer a:hover { color: var(--text); }
         <div class="glass reveal"><h4>앱 잠금</h4><p>Face ID·Touch ID 또는 기기 암호로 가족의 기록을 지켜요.</p></div>
         <div class="glass reveal"><h4>세 가지 언어, 세 가지 통화</h4><p>한국어·영어·일본어로 쓰고, 통화는 원·엔·달러 중에서 골라요.</p></div>
         <div class="glass reveal"><h4>밤하늘과 색상 테마</h4><p>밤하늘·그래파이트는 누구나, 앰버·로즈·라벤더·세이지·오션은 Pro에서.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="themes" aria-labelledby="themes-title">
+    <div class="wrap">
+      <div class="center reveal">
+        <p class="kicker">색상 테마</p>
+        <h2 id="themes-title">우리 집에 어울리는<br>색으로 골라요.</h2>
+        <p class="sub">밤하늘과 그래파이트는 누구나 쓸 수 있고, 앰버·로즈·라벤더·세이지·오션은 Pro에서 쓸 수 있어요. 테마는 설정에서 기기마다 따로 골라요.</p>
+      </div>
+      <div class="themes">
+        <figure class="theme reveal">
+          <div class="phone xs"><img src="assets/theme-night.webp" alt="밤하늘 테마의 홈 화면" width="300" height="652" loading="lazy"></div>
+          <figcaption><i style="background:#FFA040"></i>밤하늘</figcaption>
+        </figure>
+        <figure class="theme reveal">
+          <div class="phone xs"><img src="assets/theme-graphite.webp" alt="그래파이트 테마의 홈 화면" width="300" height="652" loading="lazy"></div>
+          <figcaption><i style="background:#FF3030"></i>그래파이트</figcaption>
+        </figure>
+        <figure class="theme reveal">
+          <div class="phone xs"><img src="assets/theme-amber.webp" alt="앰버 테마의 홈 화면" width="300" height="652" loading="lazy"></div>
+          <figcaption><i style="background:#FF8A3D"></i>앰버 <span class="tag">Pro</span></figcaption>
+        </figure>
+        <figure class="theme reveal">
+          <div class="phone xs"><img src="assets/theme-rose.webp" alt="로즈 테마의 홈 화면" width="300" height="652" loading="lazy"></div>
+          <figcaption><i style="background:#FF3D8B"></i>로즈 <span class="tag">Pro</span></figcaption>
+        </figure>
+        <figure class="theme reveal">
+          <div class="phone xs"><img src="assets/theme-lavender.webp" alt="라벤더 테마의 홈 화면" width="300" height="652" loading="lazy"></div>
+          <figcaption><i style="background:#AD9DE6"></i>라벤더 <span class="tag">Pro</span></figcaption>
+        </figure>
+        <figure class="theme reveal">
+          <div class="phone xs"><img src="assets/theme-sage.webp" alt="세이지 테마의 홈 화면" width="300" height="652" loading="lazy"></div>
+          <figcaption><i style="background:#E39A73"></i>세이지 <span class="tag">Pro</span></figcaption>
+        </figure>
+        <figure class="theme reveal">
+          <div class="phone xs"><img src="assets/theme-ocean.webp" alt="오션 테마의 홈 화면" width="300" height="652" loading="lazy"></div>
+          <figcaption><i style="background:#86ABDB"></i>오션 <span class="tag">Pro</span></figcaption>
+        </figure>
       </div>
     </div>
   </section>
